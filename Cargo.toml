@@ -30,7 +30,7 @@ chrono = { version = "0.4", default-features = false, features = ["clock", "serd
 
 # Utilities
 dirs = "7.0"
-rpassword = "7.4"
+rpassword = "8.0"
 
 # `zeldoc update`: reinstalls with the release's own installer. axoupdater
 # only reads the receipt the installer left behind; its own update asks
